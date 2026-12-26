@@ -16,8 +16,8 @@ class Settings(BaseSettings):
 
     openai_api_key: str = ""
     openai_base_url: str = "https://api.openai.com/v1"
-    openai_vision_model: str = "gpt-4.1"
-    openai_text_model: str = "gpt-4.1-mini"
+    openai_vision_model: str = "gpt-6-luna"
+    openai_text_model: str = "gpt-6-luna"
 
 
     soniox_api_key: str = ""

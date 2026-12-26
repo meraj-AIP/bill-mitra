@@ -41,7 +41,8 @@ async def chat_json(model: str, system: str, user_content: Any, temperature: flo
         "model": model,
         "temperature": temperature,
         # Azure reserves rate-limit quota for the full output budget up front, so keep it tight.
-        "max_tokens": max_tokens,
+        "max_completion_tokens": max_tokens,
+        "reasoning_effort": "none",
         "response_format": {"type": "json_object"},
         "messages": [{"role": "system", "content": system}, {"role": "user", "content": user_content}],
     }
